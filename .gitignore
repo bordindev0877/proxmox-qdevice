@@ -1,5 +1,4 @@
 # Environment files with sensitive data
-.env
 
 # Docker volumes
 data/
@@ -8,9 +7,10 @@ data/
 # compose.dev.yaml is for local builds only
 
 # IDE
-.vscode/
 .idea/
 
 # OS
 .DS_Store
 Thumbs.db
+config.bat
+node_modules
